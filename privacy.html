@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ChatBranch Privacy Policy</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --bg: #f5f7fb;
+        --card: #ffffff;
+        --text: #1f2937;
+        --muted: #6b7280;
+        --line: #dbe3ef;
+        --brand-a: #2563eb;
+        --brand-b: #10b981;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        background: linear-gradient(180deg, #eef4ff 0%, var(--bg) 100%);
+        color: var(--text);
+        line-height: 1.65;
+      }
+
+      .wrap {
+        max-width: 900px;
+        margin: 0 auto;
+        padding: 40px 20px 64px;
+      }
+
+      .card {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 20px;
+        padding: 32px;
+        box-shadow: 0 12px 40px rgba(15, 23, 42, 0.08);
+      }
+
+      h1, h2, h3 {
+        line-height: 1.25;
+        margin-top: 0;
+      }
+
+      h1 {
+        font-size: 2rem;
+        margin-bottom: 10px;
+      }
+
+      h2 {
+        font-size: 1.35rem;
+        margin-top: 32px;
+        padding-top: 18px;
+        border-top: 1px solid var(--line);
+      }
+
+      h3 {
+        font-size: 1.05rem;
+        margin-top: 22px;
+        margin-bottom: 8px;
+      }
+
+      p, li {
+        font-size: 0.98rem;
+      }
+
+      .lead {
+        color: var(--muted);
+        margin-bottom: 20px;
+      }
+
+      .brand {
+        display: inline-block;
+        font-weight: 800;
+        background: linear-gradient(90deg, var(--brand-a), var(--brand-b));
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+      }
+
+      .meta {
+        color: var(--muted);
+        font-size: 0.92rem;
+      }
+
+      ul {
+        padding-left: 20px;
+      }
+
+      a {
+        color: var(--brand-a);
+      }
+
+      .section-note {
+        color: var(--muted);
+        font-size: 0.94rem;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <div class="card">
+        <h1><span class="brand">ChatBranch</span> Privacy Policy</h1>
+        <p class="meta">Last updated: 2026-04-02</p>
+        <p class="lead">
+          This page describes how ChatBranch handles user data for its Chrome/Edge browser extension.
+        </p>
+
+        <h2>中文</h2>
+
+        <h3>1. 我们处理哪些数据</h3>
+        <p>ChatBranch 是一个运行在用户本地浏览器中的扩展，用于在支持的 AI 对话网站中提供对话索引、分支提问、提示词库和导出功能。</p>
+        <p>在用户主动使用相关功能时，ChatBranch 可能会处理以下信息：</p>
+        <ul>
+          <li>当前网页中已经渲染的对话内容</li>
+          <li>用户主动选中的文本</li>
+          <li>用户在扩展中输入的问题、提示词内容和自定义名称</li>
+          <li>用户在扩展设置中保存的偏好配置</li>
+          <li>用户主动导出的对话内容</li>
+        </ul>
+
+        <h3>2. 数据保存在哪里</h3>
+        <p>ChatBranch 不运行开发者自有服务器，不会将上述数据上传到开发者服务器。</p>
+        <p>扩展保存的数据主要存储在用户本地浏览器环境中，包括但不限于：</p>
+        <ul>
+          <li><code>chrome.storage.local</code> 中的设置、提示词库、自定义名称和临时状态</li>
+          <li>用户主动导出到本地设备的文件</li>
+          <li>用户当前访问网站本身已经显示在页面中的内容</li>
+        </ul>
+
+        <h3>3. 数据如何使用</h3>
+        <p>这些数据仅用于实现扩展功能，例如：</p>
+        <ul>
+          <li>生成对话索引并支持跳转</li>
+          <li>基于用户选中文本发起分支提问</li>
+          <li>保存和管理提示词库</li>
+          <li>记住用户设置和自定义名称</li>
+          <li>导出用户选择的对话内容</li>
+          <li>复制公式对应的 LaTeX 文本</li>
+        </ul>
+
+        <h3>4. 数据共享方式</h3>
+        <p>ChatBranch 不会出售、出租或以其他商业方式共享用户数据给第三方。</p>
+        <p>ChatBranch 不会将用户数据发送到开发者控制的服务器。</p>
+        <p>当用户主动使用相关功能时，数据可能仅在以下范围内流转：</p>
+        <ul>
+          <li>用户本地浏览器内部</li>
+          <li>用户当前主动访问并使用的 AI 网站</li>
+          <li>用户主动触发的浏览器能力，例如复制到剪贴板、导出文件或在新标签页打开目标网站</li>
+        </ul>
+
+        <h3>5. 权限说明</h3>
+        <ul>
+          <li><code>storage</code>：保存设置、提示词库和其他本地配置</li>
+          <li><code>activeTab</code>：在当前活动页面上执行与功能相关的操作</li>
+          <li><code>scripting</code>：在受支持页面中注入功能脚本</li>
+          <li><code>contextMenus</code>：提供右键菜单发起分支提问</li>
+        </ul>
+
+        <h3>6. 数据保留与控制</h3>
+        <ul>
+          <li>在扩展界面中删除提示词、自定义名称或配置</li>
+          <li>清除浏览器扩展数据</li>
+          <li>删除本地导出的文件</li>
+          <li>卸载扩展</li>
+        </ul>
+
+        <h3>7. 联系方式</h3>
+        <p><a href="mailto:yunduohan65@gmail.com">yunduohan65@gmail.com</a></p>
+
+        <h2>English</h2>
+
+        <h3>1. What data ChatBranch handles</h3>
+        <p>ChatBranch is a browser extension that runs locally in the user's browser and provides conversation navigation, branch asking, prompt library, and export features on supported AI chat websites.</p>
+        <p>When the user actively uses these features, ChatBranch may process:</p>
+        <ul>
+          <li>Conversation content already rendered on the current page</li>
+          <li>Text explicitly selected by the user</li>
+          <li>Questions, prompt content, and custom labels entered by the user</li>
+          <li>User preferences and extension settings</li>
+          <li>Conversation content explicitly exported by the user</li>
+        </ul>
+
+        <h3>2. Where data is stored</h3>
+        <p>ChatBranch does not operate a developer-owned backend server and does not upload this data to a developer server.</p>
+        <p>Data is stored primarily in the user's local browser environment, including:</p>
+        <ul>
+          <li>Settings, prompt library items, custom names, and temporary state in <code>chrome.storage.local</code></li>
+          <li>Files explicitly exported by the user to their local device</li>
+          <li>Content already shown by the website the user is currently visiting</li>
+        </ul>
+
+        <h3>3. How data is used</h3>
+        <ul>
+          <li>Building and navigating a conversation outline</li>
+          <li>Creating branch prompts from user-selected text</li>
+          <li>Saving and managing the prompt library</li>
+          <li>Remembering settings and custom labels</li>
+          <li>Exporting conversation content selected by the user</li>
+          <li>Copying LaTeX text from rendered formulas</li>
+        </ul>
+
+        <h3>4. How data is shared</h3>
+        <p>ChatBranch does not sell, rent, or otherwise commercially share user data with third parties.</p>
+        <p>ChatBranch does not send user data to servers controlled by the developer.</p>
+        <p>When a user actively uses the extension, data may flow only among:</p>
+        <ul>
+          <li>The user's local browser</li>
+          <li>The AI website the user is actively using</li>
+          <li>Browser features explicitly triggered by the user, such as clipboard copy, file export, or opening a target website in a new tab</li>
+        </ul>
+
+        <h3>5. Permissions used</h3>
+        <ul>
+          <li><code>storage</code> for saving settings, prompt library items, and other local preferences</li>
+          <li><code>activeTab</code> for operating on the current tab when the user triggers a feature</li>
+          <li><code>scripting</code> for running extension logic on supported pages</li>
+          <li><code>contextMenus</code> for providing right-click actions such as branch asking</li>
+        </ul>
+
+        <h3>6. Data retention and user control</h3>
+        <ul>
+          <li>Deleting prompts, custom names, or settings in the extension</li>
+          <li>Clearing browser extension data</li>
+          <li>Deleting exported local files</li>
+          <li>Uninstalling the extension</li>
+        </ul>
+
+        <h3>7. Contact</h3>
+        <p><a href="mailto:yunduohan65@gmail.com">yunduohan65@gmail.com</a></p>
+
+        <p class="section-note">If ChatBranch's data handling changes, this policy may be updated and the latest version will be published on this page.</p>
+      </div>
+    </div>
+  </body>
+</html>
